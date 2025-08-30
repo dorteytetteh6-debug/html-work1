@@ -1,0 +1,30 @@
+<html>
+<head>
+    <title>Welcome to my website</title>
+</head>
+<body>
+    <header>
+        <h1>Dortey's Website</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section>
+        <h2>About</h2>
+        <p>Dortey is cool.</p>
+    </section>
+
+    <section>
+        <h2>Profile</h2>
+        <p>Dortey Tetteh</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025</p>
+    </footer>
+</body>
+</html>
